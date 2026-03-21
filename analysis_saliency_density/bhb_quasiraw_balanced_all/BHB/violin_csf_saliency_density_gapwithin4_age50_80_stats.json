@@ -1,0 +1,18 @@
+{
+  "roi": "CSF",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "gapwithin4"
+  ],
+  "n": {
+    "gapwithin4": 17
+  },
+  "mean": {
+    "gapwithin4": 8.889420524323062e-07
+  },
+  "median": {
+    "gapwithin4": 8.852853375831672e-07
+  },
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/violin_csf_saliency_density_gapwithin4_age50_80.png"
+}

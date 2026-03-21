@@ -1,0 +1,25 @@
+{
+  "roi": "WM",
+  "metric_column": "saliency_sum",
+  "metric_label": "saliency sum",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "median": {
+    "mae5within": 0.31385813922658234,
+    "mae5below": 0.4044392525497015
+  },
+  "mean": {
+    "mae5within": 0.32106746415527254,
+    "mae5below": 0.4084574666895317
+  },
+  "mannwhitney_u": 10.0,
+  "p_value": 0.0007249993612304641,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_wm_saliency_sum_mae5within_mae5below.png"
+}

@@ -1,0 +1,25 @@
+{
+  "roi": "CSF",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "mae5within",
+    "mae5above"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "mae5within": 201,
+    "mae5above": 126
+  },
+  "median": {
+    "mae5within": 7.211448164178514e-07,
+    "mae5above": 7.831491133715442e-07
+  },
+  "mean": {
+    "mae5within": 7.36074249668811e-07,
+    "mae5above": 7.870999367944679e-07
+  },
+  "mannwhitney_u": 8740.0,
+  "p_value": 2.4233455932861814e-06,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_csf_saliency_density_mae5within_mae5above_age20_80.png"
+}

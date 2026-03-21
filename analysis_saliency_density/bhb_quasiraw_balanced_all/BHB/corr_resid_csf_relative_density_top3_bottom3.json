@@ -1,0 +1,21 @@
+{
+  "roi": "CSF",
+  "metric_column": "relative_density",
+  "metric_label": "relative density",
+  "labels": [
+    "top3",
+    "bottom3"
+  ],
+  "n_total": 30,
+  "n_by_label": {
+    "top3": 15,
+    "bottom3": 15
+  },
+  "pearson_r": 0.2262174808318655,
+  "pearson_p": 0.22934251051641177,
+  "spearman_rho": 0.2654060066740823,
+  "spearman_p": 0.15634031344449362,
+  "fit_slope": 0.018631231849282802,
+  "fit_intercept": 5.63176126985803,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/corr_resid_csf_relative_density_top3_bottom3.png"
+}

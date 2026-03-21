@@ -1,0 +1,25 @@
+{
+  "roi": "WM",
+  "metric_column": "n_voxels",
+  "metric_label": "n voxels",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "median": {
+    "mae5within": 698371.0,
+    "mae5below": 816404.0
+  },
+  "mean": {
+    "mae5within": 691760.1,
+    "mae5below": 827101.9230769231
+  },
+  "mannwhitney_u": 5.0,
+  "p_value": 0.00022422465089762275,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_wm_saliency_nvoxels_mae5within_mae5below.png"
+}

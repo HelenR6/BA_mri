@@ -1,0 +1,25 @@
+{
+  "roi": "peri_vent",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "median": {
+    "mae5within": 1.7203874357685383e-06,
+    "mae5below": 1.6808495426843067e-06
+  },
+  "mean": {
+    "mae5within": 1.70642542226758e-06,
+    "mae5below": 1.713182197317419e-06
+  },
+  "mannwhitney_u": 68.0,
+  "p_value": 0.8767870883365486,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_peri_vent_saliency_density_mae5within_mae5below.png"
+}

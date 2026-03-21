@@ -1,0 +1,25 @@
+{
+  "roi": "CSF",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "n": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "mean": {
+    "mae5within": 8.813430124957123e-07,
+    "mae5below": 7.754323210319551e-07
+  },
+  "median": {
+    "mae5within": 8.902616231509347e-07,
+    "mae5below": 7.747783621527477e-07
+  },
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/violin_csf_saliency_density_mae5within_mae5below.png",
+  "mannwhitney_u": 94.0,
+  "p_value": 0.07714537101088105,
+  "alternative": "two-sided"
+}

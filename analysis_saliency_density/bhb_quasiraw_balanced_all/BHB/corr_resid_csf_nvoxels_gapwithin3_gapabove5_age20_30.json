@@ -1,0 +1,21 @@
+{
+  "roi": "CSF",
+  "metric_column": "n_voxels",
+  "metric_label": "n voxels",
+  "labels": [
+    "mae3within",
+    "mae5above"
+  ],
+  "n_total": 244,
+  "n_by_label": {
+    "mae3within": 118,
+    "mae5above": 126
+  },
+  "pearson_r": 0.13836391138578688,
+  "pearson_p": 0.03072487247517851,
+  "spearman_rho": 0.16676538253431306,
+  "spearman_p": 0.00905731186426023,
+  "fit_slope": 1010.219982135382,
+  "fit_intercept": 325109.14910438564,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/corr_resid_csf_nvoxels_mae3within_mae5above_age20_30.png"
+}

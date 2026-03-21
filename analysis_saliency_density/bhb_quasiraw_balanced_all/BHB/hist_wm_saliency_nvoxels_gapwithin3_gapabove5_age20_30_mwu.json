@@ -1,0 +1,25 @@
+{
+  "roi": "WM",
+  "metric_column": "n_voxels",
+  "metric_label": "n voxels",
+  "labels": [
+    "gapwithin3",
+    "gapabove5"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "gapwithin3": 118,
+    "gapabove5": 126
+  },
+  "median": {
+    "gapwithin3": 707466.5,
+    "gapabove5": 698964.0
+  },
+  "mean": {
+    "gapwithin3": 710140.9406779661,
+    "gapabove5": 707207.5714285715
+  },
+  "mannwhitney_u": 8046.0,
+  "p_value": 0.26704882290471,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_wm_saliency_nvoxels_gapwithin3_gapabove5_age20_30.png"
+}

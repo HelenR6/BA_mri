@@ -1,0 +1,30 @@
+{
+  "roi": "ventricle",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "gapwithin3",
+    "gapabove5"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "gapwithin3": 118,
+    "gapabove5": 126
+  },
+  "median": {
+    "gapwithin3": 1.4921447273832657e-06,
+    "gapabove5": 1.8881044876389996e-06
+  },
+  "mean": {
+    "gapwithin3": 1.5225383281222903e-06,
+    "gapabove5": 1.8590281110768123e-06
+  },
+  "mannwhitney_u": 4433.0,
+  "p_value": 5.1524942156546665e-08,
+  "cohens_d": -0.7457770140361188,
+  "cohens_d_order": [
+    "gapwithin3",
+    "gapabove5"
+  ],
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_ventricular_saliency_density_gapwithin3_gapabove5_age20_30.png"
+}

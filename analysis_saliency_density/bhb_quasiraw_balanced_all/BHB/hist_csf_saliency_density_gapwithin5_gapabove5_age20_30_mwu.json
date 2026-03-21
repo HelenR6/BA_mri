@@ -1,0 +1,30 @@
+{
+  "roi": "CSF",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "gapwithin5",
+    "gapabove5"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "gapwithin5": 191,
+    "gapabove5": 126
+  },
+  "median": {
+    "gapwithin5": 7.149027937952651e-07,
+    "gapabove5": 7.831491133715442e-07
+  },
+  "mean": {
+    "gapwithin5": 7.28468555279968e-07,
+    "gapabove5": 7.870999367944679e-07
+  },
+  "mannwhitney_u": 7832.0,
+  "p_value": 1.4414697645441628e-07,
+  "cohens_d": -0.6141329130367341,
+  "cohens_d_order": [
+    "gapwithin5",
+    "gapabove5"
+  ],
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_csf_saliency_density_gapwithin5_gapabove5_age20_30.png"
+}

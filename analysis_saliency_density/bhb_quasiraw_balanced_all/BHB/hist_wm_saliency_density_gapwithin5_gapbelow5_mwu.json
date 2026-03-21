@@ -1,0 +1,25 @@
+{
+  "roi": "WM",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "median": {
+    "mae5within": 4.574232140044932e-07,
+    "mae5below": 4.879711813335987e-07
+  },
+  "mean": {
+    "mae5within": 4.624421466889222e-07,
+    "mae5below": 4.933768870554685e-07
+  },
+  "mannwhitney_u": 35.0,
+  "p_value": 0.06732289313487129,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_wm_saliency_density_mae5within_mae5below.png"
+}

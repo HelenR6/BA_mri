@@ -1,0 +1,21 @@
+{
+  "roi": "WM",
+  "metric_column": "saliency_sum",
+  "metric_label": "saliency sum",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "n_total": 23,
+  "n_by_label": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "pearson_r": -0.821542793374143,
+  "pearson_p": 1.5418997412290106e-06,
+  "spearman_rho": -0.8310276679841897,
+  "spearman_p": 9.084332274615623e-07,
+  "fit_slope": -0.004976234262771197,
+  "fit_intercept": 0.31751941226979596,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/corr_resid_wm_sum_mae5within_mae5below.png"
+}

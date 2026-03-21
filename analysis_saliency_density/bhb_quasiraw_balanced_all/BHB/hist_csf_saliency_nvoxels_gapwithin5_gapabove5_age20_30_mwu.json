@@ -1,0 +1,25 @@
+{
+  "roi": "CSF",
+  "metric_column": "n_voxels",
+  "metric_label": "n voxels",
+  "labels": [
+    "mae5within",
+    "mae5above"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "mae5within": 191,
+    "mae5above": 126
+  },
+  "median": {
+    "mae5within": 319236.0,
+    "mae5above": 332653.0
+  },
+  "mean": {
+    "mae5within": 321571.8376963351,
+    "mae5above": 336396.7698412698
+  },
+  "mannwhitney_u": 9795.0,
+  "p_value": 0.005081733101448508,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_csf_saliency_nvoxels_mae5within_mae5above_age20_30.png"
+}

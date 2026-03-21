@@ -1,0 +1,21 @@
+{
+  "roi": "ventricle",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "n_total": 23,
+  "n_by_label": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "pearson_r": 0.5895878391435019,
+  "pearson_p": 0.003068801223320438,
+  "spearman_rho": 0.6225296442687748,
+  "spearman_p": 0.0015122486285884704,
+  "fit_slope": 3.1488182858388736e-08,
+  "fit_intercept": 2.2620924952303806e-06,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/corr_resid_ventricular_saliency_mae5within_mae5below.png"
+}

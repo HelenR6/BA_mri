@@ -1,0 +1,25 @@
+{
+  "roi": "ventricle",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "n": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "mean": {
+    "mae5within": 2.21378620877654e-06,
+    "mae5below": 1.7065512146789017e-06
+  },
+  "median": {
+    "mae5within": 2.392576965601754e-06,
+    "mae5below": 1.610173374599446e-06
+  },
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/violin_ventricular_saliency_density_mae5within_mae5below.png",
+  "mannwhitney_u": 104.0,
+  "p_value": 0.01695562163570065,
+  "alternative": "two-sided"
+}

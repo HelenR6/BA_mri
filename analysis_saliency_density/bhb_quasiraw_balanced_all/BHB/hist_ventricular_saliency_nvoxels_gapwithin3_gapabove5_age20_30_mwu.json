@@ -1,0 +1,30 @@
+{
+  "roi": "ventricle",
+  "metric_column": "n_voxels",
+  "metric_label": "n voxels",
+  "labels": [
+    "gapwithin3",
+    "gapabove5"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "gapwithin3": 118,
+    "gapabove5": 126
+  },
+  "median": {
+    "gapwithin3": 15612.0,
+    "gapabove5": 21200.5
+  },
+  "mean": {
+    "gapwithin3": 16361.847457627118,
+    "gapabove5": 21570.0
+  },
+  "mannwhitney_u": 4860.5,
+  "p_value": 3.011305341383522e-06,
+  "cohens_d": -0.6341680924313211,
+  "cohens_d_order": [
+    "gapwithin3",
+    "gapabove5"
+  ],
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_ventricular_saliency_nvoxels_gapwithin3_gapabove5_age20_30.png"
+}

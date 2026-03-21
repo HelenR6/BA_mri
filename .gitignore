@@ -1,0 +1,29 @@
+# Root-level directory policy:
+# only keep these directories visible to git:
+# - analysis_saliency_density
+# - analysis_voxelwise
+# - brain_age
+# - code
+# - docs
+# - shell
+/*/
+!/analysis_saliency_density/
+!/analysis_saliency_density/**
+!/analysis_voxelwise/
+!/analysis_voxelwise/**
+!/brain_age/
+!/brain_age/**
+!/code/
+!/code/**
+!/docs/
+!/docs/**
+!/shell/
+!/shell/**
+
+# Root-level file policy:
+# keep root files by default, except AGENTS.md
+/AGENTS.md
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]

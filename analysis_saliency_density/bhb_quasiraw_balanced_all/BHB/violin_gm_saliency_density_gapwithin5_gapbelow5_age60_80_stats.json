@@ -1,0 +1,30 @@
+{
+  "roi": "GM",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "gapwithin5",
+    "gapbelow5"
+  ],
+  "n": {
+    "gapwithin5": 10,
+    "gapbelow5": 13
+  },
+  "mean": {
+    "gapwithin5": 3.529960744675628e-07,
+    "gapbelow5": 3.874623872169489e-07
+  },
+  "median": {
+    "gapwithin5": 3.420806654848756e-07,
+    "gapbelow5": 3.846797505089728e-07
+  },
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/violin_gm_saliency_density_gapwithin5_gapbelow5_age60_80.png",
+  "mannwhitney_u": 33.0,
+  "p_value": 0.05075480551386298,
+  "cohens_d": -1.2182403599647813,
+  "cohens_d_order": [
+    "gapwithin5",
+    "gapbelow5"
+  ],
+  "alternative": "two-sided"
+}

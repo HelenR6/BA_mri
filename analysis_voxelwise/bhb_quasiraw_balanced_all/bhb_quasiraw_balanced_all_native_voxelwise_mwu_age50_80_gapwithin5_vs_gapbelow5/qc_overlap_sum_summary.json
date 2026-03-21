@@ -1,0 +1,60 @@
+{
+  "target_sum": 1.0,
+  "tolerance": 0.05,
+  "overall": {
+    "overlap_sum": {
+      "n": 36,
+      "mean": 0.821249713514035,
+      "std": 0.039998363546890965,
+      "min": 0.7456147040641384,
+      "max": 0.9181890818144643
+    },
+    "overlap_fraction_of_full": {
+      "n": 36,
+      "mean": 0.8212497446649452,
+      "std": 0.03999840107872821,
+      "min": 0.7456146720564972,
+      "max": 0.9181891940979118
+    },
+    "close_to_target_count": 0,
+    "close_to_target_ratio": 0.0
+  },
+  "by_group": {
+    "gapbelow5": {
+      "overlap_sum": {
+        "n": 18,
+        "mean": 0.8011888615371897,
+        "std": 0.03276416108090825,
+        "min": 0.7456147040641384,
+        "max": 0.8647737654774298
+      },
+      "overlap_fraction_of_full": {
+        "n": 18,
+        "mean": 0.8011888525619235,
+        "std": 0.03276418779786384,
+        "min": 0.7456146720564972,
+        "max": 0.8647735422534176
+      },
+      "close_to_target_count": 0,
+      "close_to_target_ratio": 0.0
+    },
+    "gapwithin5": {
+      "overlap_sum": {
+        "n": 18,
+        "mean": 0.8413105654908803,
+        "std": 0.03635068579062871,
+        "min": 0.8003244833197933,
+        "max": 0.9181890818144643
+      },
+      "overlap_fraction_of_full": {
+        "n": 18,
+        "mean": 0.841310636767967,
+        "std": 0.03635070001688769,
+        "min": 0.8003247370142752,
+        "max": 0.9181891940979118
+      },
+      "close_to_target_count": 0,
+      "close_to_target_ratio": 0.0
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "roi": "WM",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "gapwithin5",
+    "gapabove5"
+  ],
+  "n_total": 317,
+  "n_by_label": {
+    "gapwithin5": 191,
+    "gapabove5": 126
+  },
+  "pearson_r": -0.45794687835495157,
+  "pearson_p": 7.71819192222579e-18,
+  "spearman_rho": -0.45090143067132077,
+  "spearman_p": 2.792803501102525e-17,
+  "fit_slope": -3.882113842818773e-09,
+  "fit_intercept": 5.738775778888426e-07,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/corr_resid_wm_density_gapwithin5_gapabove5_age20_30.png"
+}

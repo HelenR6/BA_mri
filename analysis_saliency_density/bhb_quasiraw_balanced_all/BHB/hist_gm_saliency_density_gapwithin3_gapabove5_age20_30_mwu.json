@@ -1,0 +1,25 @@
+{
+  "roi": "GM",
+  "metric_column": "density",
+  "metric_label": "saliency density",
+  "labels": [
+    "gapwithin3",
+    "gapabove5"
+  ],
+  "alternative": "two-sided",
+  "n": {
+    "gapwithin3": 118,
+    "gapabove5": 126
+  },
+  "median": {
+    "gapwithin3": 3.7176433375398467e-07,
+    "gapabove5": 3.7637490741656386e-07
+  },
+  "mean": {
+    "gapwithin3": 3.7275948334125363e-07,
+    "gapabove5": 3.7708284324057284e-07
+  },
+  "mannwhitney_u": 6626.0,
+  "p_value": 0.1427495831982657,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/hist_gm_saliency_density_gapwithin3_gapabove5_age20_30.png"
+}

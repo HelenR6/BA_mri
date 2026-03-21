@@ -1,0 +1,21 @@
+{
+  "roi": "WM",
+  "metric_column": "n_voxels",
+  "metric_label": "n voxels",
+  "labels": [
+    "mae5within",
+    "mae5below"
+  ],
+  "n_total": 23,
+  "n_by_label": {
+    "mae5within": 10,
+    "mae5below": 13
+  },
+  "pearson_r": -0.8208555681749465,
+  "pearson_p": 1.6002313088922592e-06,
+  "spearman_rho": -0.8488142292490118,
+  "spearman_p": 3.069230873072764e-07,
+  "fit_slope": -6818.792251861169,
+  "fit_intercept": 695712.1859332628,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/corr_resid_wm_nvoxels_mae5within_mae5below.png"
+}

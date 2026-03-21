@@ -1,0 +1,30 @@
+{
+  "roi": "CSF",
+  "metric_column": "relative_density",
+  "metric_label": "relative density",
+  "labels": [
+    "top3",
+    "bottom3"
+  ],
+  "n": {
+    "top3": 15,
+    "bottom3": 15
+  },
+  "mean": {
+    "top3": 5.509089418686001,
+    "bottom3": 5.724078286894
+  },
+  "median": {
+    "top3": 5.59613767796,
+    "bottom3": 5.6657532057
+  },
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/violin_csf_saliency_relative_density_top3_bottom3.png",
+  "mannwhitney_u": 112.0,
+  "p_value": 1.0,
+  "cohens_d": -0.16848512620930464,
+  "cohens_d_order": [
+    "top3",
+    "bottom3"
+  ],
+  "alternative": "two-sided"
+}

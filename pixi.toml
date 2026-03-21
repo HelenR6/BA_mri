@@ -1,0 +1,25 @@
+[workspace]
+name = "BA_fmri"
+platforms = ["linux-64"]
+channels = ["conda-forge", "pytorch"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+# Match your working environment
+python = "3.8.*"
+
+# PyTorch (known-good, no ITT crash)
+pytorch = "1.7.1"
+#torchvision = "0.8.2.*"
+cudatoolkit = "10.2.*"
+cudnn = "7.6.*"
+
+# MRI / DL
+monai = "*"
+nibabel = "*"
+numpy = "*"
+pandas = "*"
+scikit-learn = "*"
+tqdm = "*"

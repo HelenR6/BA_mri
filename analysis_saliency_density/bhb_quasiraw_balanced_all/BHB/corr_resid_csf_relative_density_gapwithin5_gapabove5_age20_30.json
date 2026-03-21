@@ -1,0 +1,21 @@
+{
+  "roi": "CSF",
+  "metric_column": "relative_density",
+  "metric_label": "relative density",
+  "labels": [
+    "gapwithin5",
+    "gapabove5"
+  ],
+  "n_total": 317,
+  "n_by_label": {
+    "gapwithin5": 191,
+    "gapabove5": 126
+  },
+  "pearson_r": 0.2706193663045283,
+  "pearson_p": 1.0044421658105915e-06,
+  "spearman_rho": 0.35948696543831393,
+  "spearman_p": 4.194635147786458e-11,
+  "fit_slope": 0.05105124234365418,
+  "fit_intercept": 5.095589144237961,
+  "output_png": "analysis_saliency_density/bhb_quasiraw_balanced_all/BHB/corr_resid_csf_relative_density_gapwithin5_gapabove5_age20_30.png"
+}
